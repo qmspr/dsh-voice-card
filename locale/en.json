@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Voice Card",
+    "description": "Record your voice and get its type, timbre traits and a grade — locally, or with an audio model",
+    "detail": "Click the mic button on the right of the composer and talk for about 20 seconds (or pick an audio file). By default everything is analysed locally in the browser — pitch, formants, breathiness and speaking rate — and rendered as a voice card: main voice type, secondary timbre traits, a six-axis radar, an S/SS/SSS grade and a best-match companion voice. Switch to Model hearing in settings and the clip (up to the first 60 seconds) is sent to the provider you configured, returning timbre, texture, pace, mood and advice instead."
+  }
+}

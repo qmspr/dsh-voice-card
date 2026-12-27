@@ -1,0 +1,51 @@
+{
+  "name": "dsh-voice-card",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "声鉴卡：DeepSeek Harness 插件，录一段说话声测主音色、辅音色、六维与等级，可选听觉模型点评",
+  "license": "MIT",
+  "author": "dsh-voice-card contributors",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "voice",
+    "voice-card",
+    "声鉴卡"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qmspr/dsh-voice-card.git"
+  },
+  "homepage": "https://github.com/qmspr/dsh-voice-card#readme",
+  "bugs": {
+    "url": "https://github.com/qmspr/dsh-voice-card/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "icon.svg",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs/DETAIL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
